@@ -1,6 +1,6 @@
-# 📚 icimik
+# 📚 Icimik
 
-Welcome to **icimik** — a creative organization dedicated to the art of storytelling.
+Welcome to **Icimik** — a creative organization dedicated to the art of storytelling.
 
 We craft and publish original **fiction** and **non-fiction** literature, bringing compelling narratives and thoughtful ideas to life.
 
